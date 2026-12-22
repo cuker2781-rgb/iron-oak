@@ -1,0 +1,214 @@
+{
+  "brand": [
+    "IRON & OAK"
+  ],
+  "nav": [
+    "Home",
+    "Services",
+    "Barbers",
+    "Works",
+    "Contact",
+    "Booking",
+    "Page not found"
+  ],
+  "desc": [
+    "Classic cuts and hot-towel shaves.",
+    "Explore prices and appointment lengths.",
+    "Meet our five master barbers.",
+    "Browse our cuts and beard styling.",
+    "Studio hours and messages.",
+    "Choose your barber and time.",
+    "Return to our barbershop."
+  ],
+  "langs": [
+    "EN",
+    "UA"
+  ],
+  "book": [
+    "Book now"
+  ],
+  "see": [
+    "See services"
+  ],
+  "eye": [
+    "MEN'S BARBERSHOP · SINCE 2016"
+  ],
+  "title": [
+    "SHARP LINES,",
+    "clean finish."
+  ],
+  "intro": [
+    "Classic cuts, hot-towel shaves and beard craft by five master barbers. No rush, no shortcuts."
+  ],
+  "stats": [
+    "yrs",
+    "clients",
+    "barbers"
+  ],
+  "words": [
+    "BLADE",
+    "CRAFT",
+    "CHAIR",
+    "BOOK"
+  ],
+  "story": [
+    "THE BLADE",
+    "THE CRAFT",
+    "THE CHAIR",
+    "Your chair is waiting."
+  ],
+  "copy": [
+    "Every line is drawn by hand, with steel that's honed before each client.",
+    "Scissor work, fades and tapers: patient technique, zero shortcuts.",
+    "Dark wood, brass, a glass of whisky or coffee. Your hour, your rules."
+  ],
+  "chair": [
+    "Book your chair"
+  ],
+  "end": [
+    "FROM ROUGH",
+    "to refined.",
+    "IN ONE HOUR"
+  ],
+  "services": [
+    "Classic haircut",
+    "Skin fade",
+    "Beard trim & shape",
+    "Royal hot-towel shave",
+    "Haircut + beard combo",
+    "Father & son",
+    "Styling & pomade"
+  ],
+  "details": [
+    "A tailored cut, wash and finish.",
+    "A seamless blend from bare skin to length.",
+    "Sculpted volume and crisp cheek lines.",
+    "Hot towels, warm lather and a straight razor.",
+    "A complete cut and beard reset.",
+    "Two individual cuts in one visit.",
+    "Texture and hold for the day."
+  ],
+  "filters": [
+    "All",
+    "Hair",
+    "Beard",
+    "Combo"
+  ],
+  "min": [
+    "min"
+  ],
+  "names": [
+    "Andriy \"Oak\"",
+    "Maksym",
+    "Dmytro",
+    "Taras",
+    "Serhiy",
+    "Any available barber"
+  ],
+  "jobs": [
+    "Head barber",
+    "Fades & tapers",
+    "Beard & shave",
+    "Classic cuts",
+    "Styling"
+  ],
+  "with": [
+    "Book with {name}"
+  ],
+  "steps": [
+    "Service",
+    "Barber",
+    "Date and time",
+    "Your details",
+    "Review",
+    "Appointment saved"
+  ],
+  "fields": [
+    "Name",
+    "Guest",
+    "Comment",
+    "Message"
+  ],
+  "errors": [
+    "Enter your name.",
+    "Check your details.",
+    "Choose a free time.",
+    "Enter a message.",
+    "Storage unavailable. Allow browser storage and try again.",
+    "Saved locally. Delivery failed."
+  ],
+  "next": [
+    "Continue"
+  ],
+  "back": [
+    "Back"
+  ],
+  "confirm": [
+    "Confirm booking"
+  ],
+  "local": [
+    "Demo · Appointments and messages are saved in this browser only."
+  ],
+  "send": [
+    "Save message"
+  ],
+  "saved": [
+    "Message saved on this device."
+  ],
+  "hours": [
+    "Mon–Sat",
+    "Sun"
+  ],
+  "social": [
+    "Instagram",
+    "Telegram"
+  ],
+  "labels": [
+    "Menu",
+    "Language",
+    "Previous",
+    "Next",
+    "Close",
+    "Scroll to explore",
+    "Barber portrait",
+    "Cut",
+    "Black barber chair facing a mirror between brick walls",
+    "Loading",
+    "Time",
+    "Date"
+  ],
+  "why": [
+    "Why us"
+  ],
+  "since": [
+    "Since 2016"
+  ],
+  "reviews": [
+    "In their words"
+  ],
+  "quotes": [
+    "The fade still looks sharp three weeks later.",
+    "The hot towel alone is worth the trip.",
+    "Finally, someone who gets my beard right."
+  ],
+  "clients": [
+    "Ivan",
+    "Oleh",
+    "Roman"
+  ],
+  "city": [
+    "IRON & OAK · BARBERSHOP"
+  ],
+  "lost": [
+    "A little off the top."
+  ],
+  "edition": [
+    "Signature series"
+  ],
+  "code": [
+    "404"
+  ],
+  "open": [
+    "Opening hours"
+  ]
+}
